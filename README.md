@@ -1,5 +1,5 @@
 # Portafolio-Power-BI
-# Informes hechos por José Alexander Mendoza Pinzón
+Informes hechos por José Alexander Mendoza Pinzón
 
 # Informe Ejecutivo de Indicadores de PQRSR de DIGSA
 📊 De datos crudos a decisiones: análisis de 21.391 PQRSR en Power BI
