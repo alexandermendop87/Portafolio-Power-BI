@@ -73,5 +73,20 @@ Dashboard Link: https://app.powerbi.com/groups/me/reports/dd5ddf2f-667b-4764-9d8
 <img width="1280" height="712" alt="image" src="https://github.com/user-attachments/assets/fc96e4a2-1a3e-4262-aef5-2080fe58a05c" />
 
 
+# 📊 RANKING UNIVERSIDADES COLOMBIANAS
+ Análisis basado en datos visuales de rendimiento a nivel nacional.
+
+¿Cuáles son las universidades con mejor rendimiento académico a nivel nacional?
+🔹Según el promedio Saber Pro, la Universidad con mejor rendimiento académico a nivel nacional es la Universidad de los Andes con un puntaje de 177,05.
+
+¿Qué relación existe entre graduaciones y empleabilidad?
+🔹De acuerdo al gráfico en el que relacionamos la tasa de empleabilidad con la de graduación, entre menos del 50% y el 51% de los estudiantes graduados de las universidades tienen una alta pero moderada posibilidad de conseguir empleo.
+
+Dashboard Link: https://app.powerbi.com/groups/me/reports/359e0513-eee1-4d9c-9048-c16bb0eef24b/795b3d63a9214835225b?experience=power-bi
+
+<img width="1280" height="719" alt="image" src="https://github.com/user-attachments/assets/f1fc1a06-6308-4567-ace8-1950487ae9a8" />
+
+
+
 
 
