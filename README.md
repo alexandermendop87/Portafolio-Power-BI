@@ -1,8 +1,8 @@
 # Portafolio-Power-BI
-Informes hechos por José Alexander Mendoza Pinzón
+# Informes hechos por José Alexander Mendoza Pinzón
 
-Informe: Informe Ejecutivo de Indicadores de PQRSR de DIGSA
-Descripción: 📊 De datos crudos a decisiones: análisis de 21.391 PQRSR en Power BI
+# Informe Ejecutivo de Indicadores de PQRSR de DIGSA
+📊 De datos crudos a decisiones: análisis de 21.391 PQRSR en Power BI
 
 ❓ Analicé las Peticiones, Quejas, Reclamos, Sugerencias y Recursos (PQRSR) de la Dirección General de Sanidad de una entidad gubernamental durante 6 meses, planteando primero las preguntas de negocio y resolviendo cada una con su medida DAX y visual correspondiente. Estos fueron los hallazgos clave:
 
@@ -13,4 +13,22 @@ Descripción: 📊 De datos crudos a decisiones: análisis de 21.391 PQRSR en Po
 🛜 El canal preferido no es el más "sano". La página web es el canal más usado por su atención en tiempo real, pero también donde se concentran más reclamos. Preferencia de uso y calidad de resolución no son lo mismo.
 
 Dashboard Link: https://app.powerbi.com/groups/me/reports/4b95ebbf-773a-4087-ad65-5e0b23d51763/6205246184e6630e5754?experience=power-bi
+
 <img width="1215" height="676" alt="image" src="https://github.com/user-attachments/assets/6b27169f-716f-4d28-9aac-d0491c68f3ae" />
+
+
+# Informe de Conducción Ecológica (Eco-Driving)
+🚗⛽🌱 Informe de Conducción Ecológica (Eco-Driving). Se utilizaron 30000 registros los cuales permitieron el análisis en tiempo real de la eficiencia de las flotas con el objetivo de optimizar la seguridad vial y los costos de la compañía.
+
+📈Los KPI a tener en cuenta:
+
+✅Promedio de Eco Store 
+✅Litros de combustible consumidos
+✅Eventos de frenado brusco
+
+Se puede concluir que dependiendo de la variación, si el tiempo de velocidad mínima aumenta es mayor el consumo de combustible.
+
+Sin embargo existe una preocupación en la compañía debido a la inestabilidad de la variación porque es donde se consume más combustible lo cual afecta mucho la calidad de vida de la flota con un desempeño medio.
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/6c329676-f8fd-40f5-807f-3ddd7ec60c5f" />
+
