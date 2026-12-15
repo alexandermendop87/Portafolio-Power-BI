@@ -30,5 +30,7 @@ Se puede concluir que dependiendo de la variación, si el tiempo de velocidad m�
 
 Sin embargo existe una preocupación en la compañía debido a la inestabilidad de la variación porque es donde se consume más combustible lo cual afecta mucho la calidad de vida de la flota con un desempeño medio.
 
+Dashboard Link: https://app.powerbi.com/groups/me/reports/ca789335-cbf9-4f79-8e60-a40b018eba49/4ce8ad990584eed3b6d9?experience=power-bi
+
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/6c329676-f8fd-40f5-807f-3ddd7ec60c5f" />
 
