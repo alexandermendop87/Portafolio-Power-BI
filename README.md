@@ -87,6 +87,24 @@ Dashboard Link: https://app.powerbi.com/groups/me/reports/359e0513-eee1-4d9c-904
 <img width="1280" height="719" alt="image" src="https://github.com/user-attachments/assets/f1fc1a06-6308-4567-ace8-1950487ae9a8" />
 
 
+# 📊 Análisis general de incidencias técnicas
+
+Este tablero resume el comportamiento de 10.000 incidencias técnicas registradas en diferentes categorías y niveles de severidad. 
+
+1️⃣ Los datos muestran un TTR promedio de 603,23 minutos y un TTRs promedio de 1.195,08 minutos, evidenciando tiempos considerables en la resolución de casos.
+
+2️⃣ El cumplimiento del SLA (30,36%) refleja un bajo porcentaje de casos resueltos dentro del tiempo acordado, mientras que la satisfacción promedio (3,01) sugiere una percepción moderada del servicio. 
+
+3️⃣ En cuanto a severidad, predominan las incidencias medias (3978) y altas (2989), seguidas de bajas (2047) y críticas (986), mostrando que la mayoría de los casos no alcanzan un nivel extremo de impacto, pero sí demandan atención constante.
+
+4️⃣ Desde el punto de vista cuantitativo, las categorías con mayor número de incidencias son Software (1756) y Base de Datos (1704), seguidas por Seguridad, Soporte al Usuario, Hardware y Red, todas con valores cercanos, lo que demuestra una distribución relativamente equilibrada en las causas técnicas.
+
+En conjunto, el tablero ofrece una visión integral del rendimiento operativo, destacando la necesidad de fortalecer los tiempos de respuesta, mantener la estabilidad de los sistemas y optimizar la experiencia del usuario final.
+
+Dashboard Link: https://app.powerbi.com/groups/me/reports/7274a07d-b13b-460d-8eff-279ee82a9ce3/31351ecb7635500bcdc7?experience=power-bi 
+
+<img width="1280" height="718" alt="image" src="https://github.com/user-attachments/assets/241194cc-30f3-4bf8-a7ea-8b4011d7e5b4" />
+
 
 
 
