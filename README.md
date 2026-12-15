@@ -35,7 +35,7 @@ Dashboard Link: https://app.powerbi.com/groups/me/reports/ca789335-cbf9-4f79-8e6
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/6c329676-f8fd-40f5-807f-3ddd7ec60c5f" />
 
 
-# 🚀 La Inteligencia Artificial en Colombia: del dato a la decisión 🇨🇴🤖
+# 🚀 La Inteligencia Artificial en Colombia: del dato a la decisión 🤖
 
 En un mundo donde la IA ya no es una promesa sino una realidad, contar con información clara y accionable es fundamental para tomar decisiones estratégicas.
 
