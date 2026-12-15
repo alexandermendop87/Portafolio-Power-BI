@@ -151,3 +151,19 @@ Dashboard Link: https://app.powerbi.com/groups/me/reports/79836a65-4434-4de9-af1
 
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/cba45152-fde5-4210-acfc-ae1041471900" />
 
+
+# 📊 Análisis de Asistencia Laboral 2025
+
+Durante el último año, realizamos un seguimiento detallado del comportamiento de asistencia en las diferentes áreas de la organización. Los resultados reflejan tendencias clave que impactan directamente la productividad y la gestión del talento.
+🔹 Las áreas operativas concentran los mayores índices de ausentismo, mientras que las administrativas mantienen una asistencia constante y estable.
+ 🔹 Los lunes y viernes son los días con mayor inasistencia, con picos en junio y diciembre.
+ 🔹 Los colaboradores con contratos temporales presentan más impuntualidad que el personal de planta.
+ 🔹 El ausentismo reduce la productividad en un 18%, especialmente en operaciones críticas.
+ 🔹 En los últimos 12 meses, la asistencia mejoró un 4%, reflejando un avance progresivo en la cultura de cumplimiento.
+Este tipo de análisis permite comprender mejor los comportamientos laborales y orientar decisiones basadas en datos para fortalecer la eficiencia y el compromiso del equipo.
+
+Dashboard Link: https://app.powerbi.com/groups/me/reports/a5244859-156d-4fb3-98d4-0faf2d61ef2f/b17f5e3772e86a429b1b?experience=power-bi
+
+<img width="1234" height="688" alt="image" src="https://github.com/user-attachments/assets/6c6528de-985c-4e86-ba36-b6cf6c7381e5" />
+
+
