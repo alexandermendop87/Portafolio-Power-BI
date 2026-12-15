@@ -132,3 +132,22 @@ A partir de un modelo de 50.000 registros, este tablero resume la operación log
  Dashboard Link: https://app.powerbi.com/groups/me/reports/79836a65-4434-4de9-af1b-a88d073534b2/146c2b516be9c5812bfb?experience=power-bi
 
  <img width="1280" height="716" alt="image" src="https://github.com/user-attachments/assets/e0576786-8fd1-4743-9938-e2f4e08772c4" />
+
+
+ # 📊 Informe General de Reuniones – Power BI
+
+Diseñé un dashboard interactivo en Power BI para analizar más de 100.000 reuniones, integrando datos de distintas áreas bajo un modelo de estrella optimizado que facilita la toma de decisiones estratégicas.
+
+Los resultados revelan información clave:
+Total de reuniones: 100.000
+Cumplidas: 33,25 %
+Duración promedio: 97 minutos
+Participantes promedio: 10,5
+Tasa de compromisos cumplidos: 63,44 %
+
+El análisis muestra que las áreas de Finanzas, Operaciones y TI concentran la mayor cantidad de reuniones, mientras que los días lunes y martes son los de mayor actividad. Aunque existe un alto nivel de compromiso, se evidencian oportunidades para mejorar la eficiencia y el cumplimiento de objetivos.
+
+Dashboard Link: https://app.powerbi.com/groups/me/reports/79836a65-4434-4de9-af1b-a88d073534b2/146c2b516be9c5812bfb?experience=power-bi
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/cba45152-fde5-4210-acfc-ae1041471900" />
+
