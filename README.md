@@ -34,3 +34,25 @@ Dashboard Link: https://app.powerbi.com/groups/me/reports/ca789335-cbf9-4f79-8e6
 
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/6c329676-f8fd-40f5-807f-3ddd7ec60c5f" />
 
+
+# 🚀 La Inteligencia Artificial en Colombia: del dato a la decisión 🇨🇴🤖
+
+En un mundo donde la IA ya no es una promesa sino una realidad, contar con información clara y accionable es fundamental para tomar decisiones estratégicas.
+
+Por eso diseñé este dashboard interactivo que permite:
+
+ ✅ Analizar más de 490 proyectos de IA en el país.
+ ✅ Identificar sectores con mayor inversión y crecimiento.
+ ✅ Medir impacto social a través de los beneficiarios.
+ ✅ Evaluar el retorno económico estimado de las iniciativas.
+ ✅ Priorizar regiones y sectores con mayor potencial para atraer inversión.
+💡 Con visualizaciones intuitivas, indicadores clave y un modelado de datos preparado para Power BI, este tablero busca ser una herramienta para inversionistas, empresas y responsables de política pública, que quieran entender dónde y cómo la IA está transformando Colombia.
+
+Dashboard Link: https://app.powerbi.com/groups/me/reports/6a4c62b6-01bb-406d-942a-5bc13c0b0780/ef0546e07b8bbc009224?experience=power-bi
+
+<img width="1280" height="718" alt="image" src="https://github.com/user-attachments/assets/7c89636c-c3d8-4616-b145-de0d9905ca71" />
+<img width="1280" height="716" alt="image" src="https://github.com/user-attachments/assets/a44a35da-86b4-4870-8082-019fb3c02c94" />
+<img width="1280" height="714" alt="image" src="https://github.com/user-attachments/assets/4f6a3a16-479c-4a55-b397-24f9d6c041a9" />
+
+
+
