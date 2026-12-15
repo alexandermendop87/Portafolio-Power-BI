@@ -121,3 +121,14 @@ Hoy presento un tablero que construí en Power BI donde analizo el comportamient
  <img width="1280" height="713" alt="image" src="https://github.com/user-attachments/assets/77df0791-c7f5-4280-8cba-04320f505d2e" />
 
 
+# 🚛 Análisis de desempeño logístico con Power BI
+
+A partir de un modelo de 50.000 registros, este tablero resume la operación logística nacional, combinando métricas clave y visualizaciones interactivas:
+
+ 📊 Desde el análisis técnico, se emplearon medidas DAX para calcular tiempos, eficiencia y valor facturado, integrando datos simulados con una tabla calendario y KPIs dinámicos.
+ 📈 En el plano cuantitativo, se evidencian 50.000 envíos, un tiempo promedio de entrega de 6,01 días y un 66,59 % de cumplimiento, reflejando una operación de amplio alcance y margen de mejora.
+ 💬 Desde la mirada cualitativa, el informe destaca la importancia de la trazabilidad, la eficiencia logística y la optimización continua basada en datos.
+
+ Dashboard Link: https://app.powerbi.com/groups/me/reports/79836a65-4434-4de9-af1b-a88d073534b2/146c2b516be9c5812bfb?experience=power-bi
+
+ <img width="1280" height="716" alt="image" src="https://github.com/user-attachments/assets/e0576786-8fd1-4743-9938-e2f4e08772c4" />
