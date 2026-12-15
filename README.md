@@ -55,4 +55,23 @@ Dashboard Link: https://app.powerbi.com/groups/me/reports/6a4c62b6-01bb-406d-942
 <img width="1280" height="714" alt="image" src="https://github.com/user-attachments/assets/4f6a3a16-479c-4a55-b397-24f9d6c041a9" />
 
 
+# 📈 Análisis de Emprendimiento en Colombia
+
+"Los datos no mienten… pero hay que saber escucharlos."
+En este desarrollo, creé un dashboard de análisis nacional de emprendimiento en Colombia que permite:
+
+🔍 Identificar las zonas con mayor crecimiento emprendedor
+ 💰 Analizar la relación entre inversión y empleos generados
+ 📈 Detectar los sectores con mayor potencial de crecimiento
+ 🌎 Ubicar oportunidades no explotadas por región y sector
+ 🚀 Priorizar regiones candidatas para programas de incubación y aceleración
+💡 El valor: Poder visualizar en segundos dónde están las oportunidades y cómo está evolucionando el ecosistema emprendedor en el país.
+ 📍 Desarrollado 100% con visuales nativas de Power BI.
+
+Dashboard Link: https://app.powerbi.com/groups/me/reports/dd5ddf2f-667b-4764-9d8a-bd406952bbb4/411a4d4d72b1e6b731a5?experience=power-bi
+
+<img width="1280" height="712" alt="image" src="https://github.com/user-attachments/assets/fc96e4a2-1a3e-4262-aef5-2080fe58a05c" />
+
+
+
 
