@@ -106,5 +106,18 @@ Dashboard Link: https://app.powerbi.com/groups/me/reports/7274a07d-b13b-460d-8ef
 <img width="1280" height="718" alt="image" src="https://github.com/user-attachments/assets/241194cc-30f3-4bf8-a7ea-8b4011d7e5b4" />
 
 
+# 🚀 Nuevo Dashboard de Ventas en Power BI – Insights que impulsan decisiones
+
+Hoy presento un tablero que construí en Power BI donde analizo el comportamiento comercial de una operación con más de $6.8 billones en ventas y 248.741 unidades vendidas.
+
+ A nivel técnico, integra medidas DAX optimizadas, un calendario dinámico y segmentaciones que permiten navegar los datos de forma intuitiva.
+
+ Desde la perspectiva cualitativa, el informe revela patrones de venta por mes, desempeño por producto y contribución por vendedor, además de un análisis geográfico claro.
+
+ Y en el plano cuantitativo, destaca un margen bruto del 94%, reflejo de una operación con alta eficiencia y excelente rendimiento financiero.
+
+ Dashboard Link: https://app.powerbi.com/groups/me/reports/b9eee08e-ec52-4854-8003-f669c610dd3f/dfa6f720f42e82a82efb?experience=power-bi
+
+ <img width="1280" height="713" alt="image" src="https://github.com/user-attachments/assets/77df0791-c7f5-4280-8cba-04320f505d2e" />
 
 
